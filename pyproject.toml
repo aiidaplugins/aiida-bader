@@ -28,8 +28,6 @@ dependencies = [
     "aiida-core>=2.3,<3",
     "aiida-workgraph>=0.4,<1",
     "aiida-quantumespresso>=4.11,<6",
-    "weas-widget>=0.1.25,<1",
-    "table-widget>=0.0.3,<1"
 ]
 
 [project.urls]
@@ -39,6 +37,10 @@ Source = "https://github.com/superstar54/aiida-bader"
 [project.optional-dependencies]
 cp2k = [
     "aiida-cp2k",
+]
+gui = [
+    "weas-widget>=0.1.25,<1",
+    "table-widget>=0.0.3,<1"
 ]
 docs = [
     "sphinx_rtd_theme",
