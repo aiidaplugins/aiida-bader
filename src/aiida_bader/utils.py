@@ -99,10 +99,9 @@ def install_pseudos():
     import os
     from pathlib import Path
 
-    from aiida_bader.qeapp.model import BaderConfigurationSettingsModel
+    from aiida_bader.utils import BADER_PSEUDO_GROUPS
 
-    config_instance = BaderConfigurationSettingsModel()
-    for group_label in config_instance.pseudo_group_options:
+    for group_label in BADER_PSEUDO_GROUPS:
         if not pseudo_group_exists(group_label):
             print(f"Downloading pseudopotential group '{group_label}'...")
             url = BASE_URL + group_label + ".aiida"
